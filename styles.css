@@ -65,3 +65,4 @@ form{display:grid;gap:1rem;max-width:520px;margin-top:1.5rem}form label{display:
 a.ind.core{background:var(--cobalt);border-color:var(--cobalt);color:#fff}a.ind.core .muted,a.ind.cta .muted{color:rgba(255,255,255,.88)}a.ind.cta{background:var(--ink);border-color:var(--ink);color:#fff}
 @media(min-width:900px){#services .grid{grid-template-columns:repeat(3,1fr)}}#services .grid:has(>.card:only-child){grid-template-columns:1fr}
 #services .wrap>h3+p{margin-bottom:1rem}
+.brand span{font-family:"Noto Sans Devanagari",var(--display);font-weight:800;margin-right:.04em}

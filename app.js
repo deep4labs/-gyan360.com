@@ -1,6 +1,6 @@
 /* EDIT HERE */
 const L=window.L||{};
-const CONFIG={phone:'919307481211',msg:'Hi, I would like a free demo of Gyan 360.',feed:{url:'./news.json',cacheBust:true,timeoutMs:8000,max:9}};
+const CONFIG={phone:'919307481211',msg:'Hi, I would like a free demo of अGyan360.',feed:{url:'./news.json',cacheBust:true,timeoutMs:8000,max:9}};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>{try{const x=new URL(String(u??''),location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch{return''}};
 const $=id=>document.getElementById(id),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
