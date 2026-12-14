@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"title": "Sample: Evening appointment slots now open", "summary": "This is a sample update. Replace it with your real news; the newest item appears first.", "date": "2026-12-12", "tag": "Update", "url": ""},
+    {"title": "Sample: Admissions open for the next session", "summary": "Add an http or https link in the url field to make the title clickable.", "date": "2026-12-05", "tag": "Admissions", "url": "https://example.com/admissions"}
+  ]
+}
